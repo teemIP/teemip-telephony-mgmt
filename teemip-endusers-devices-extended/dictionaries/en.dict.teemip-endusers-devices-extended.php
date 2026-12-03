@@ -195,7 +195,7 @@ Dict::Add('EN US', 'English', 'English', array(
     'Class:NetworkDevice/Attribute:tipsimcard_format/Value:esim' => 'Embedded-SIM',
     'Class:NetworkDevice/Attribute:tipsimcard_format/Value:esim+' => 'eSIM',
     'Class:NetworkDevice/Attribute:tipsimcard_id' => 'SIM Card',
-    'Class:NetworkDevice/Attribute:tipsimcard_id+' => 'SIM Card of the PC',
+    'Class:NetworkDevice/Attribute:tipsimcard_id+' => 'SIM Card of the network device',
     'Class:NetworkDevice/Attribute:tipsimcard_name' => 'Name of the SIM Card',
     'Class:NetworkDevice/Attribute:tipsimcard_name+' => '',
 ));
