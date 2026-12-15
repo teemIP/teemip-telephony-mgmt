@@ -79,10 +79,15 @@ if (!class_exists('EndUsersDevicesExtendedInstaller')) {
                     $sLang = str_replace(' ', '_', strtolower($oConfiguration->GetDefaultLanguage()));
                 }
 
-                $sFileName = dirname(__FILE__)."/data/".$sLang.".data.teemip-endusers-devices-extended.xml";
+                $sModuleDir = APPROOT.'env-'.MetaModel::GetEnvironment().'/teemip-endusers-devices-extended';
+                if (!is_dir($sModuleDir.'/data')) {
+                    $sModuleDir = dirname(__FILE__);
+                }
+
+                $sFileName = $sModuleDir."/data/".$sLang.".data.teemip-endusers-devices-extended.xml";
                 SetupLog::Info("Searching file: $sFileName");
                 if (!file_exists($sFileName)) {
-                    $sFileName = dirname(__FILE__)."/data/en_us.data.teemip-endusers-devices-extended.xml";
+                    $sFileName = $sModuleDir."/data/en_us.data.teemip-endusers-devices-extended.xml";
                 }
                 SetupLog::Info("Loading file: $sFileName");
                 $oDataLoader->StartSession($oMyChange);
